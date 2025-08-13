@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+__pycache__/
+venv/
+*.log
+build/
+dist/
+*.zip
+*.wav
+*.mp4
+*.gguf
+data/
